@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    overflow: hidden;
+    background: #1a0f12;
+  }
+
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 3px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(232, 180, 184, 0.3);
+    border-radius: 3px;
+  }
+
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(232, 180, 184, 0.3) transparent;
+  }
+}
+
+@layer utilities {
+  .animation-delay-300  { animation-delay: 0.3s; }
+  .animation-delay-600  { animation-delay: 0.6s; }
+  .animation-delay-1000 { animation-delay: 1s; }
+  .animation-delay-1400 { animation-delay: 1.4s; }
+  .animation-fill-forwards { animation-fill-mode: forwards; }
+}
